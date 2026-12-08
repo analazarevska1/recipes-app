@@ -61,7 +61,7 @@ A community-driven recipe sharing platform built with **Laravel 11**, **Tailwind
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/<your-username>/tastyshare.git
+git clone https://github.com/<analazarevska1>/tastyshare.git
 cd tastyshare
 ```
 
